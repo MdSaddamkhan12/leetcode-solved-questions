@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/MdSaddamkhan12/leetcode-solved-questions/tree/master/0058-length-of-last-word) |
 | [0344-reverse-string](https://github.com/MdSaddamkhan12/leetcode-solved-questions/tree/master/0344-reverse-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/MdSaddamkhan12/leetcode-solved-questions/tree/master/0424-longest-repeating-character-replacement) |
+| [1021-remove-outermost-parentheses](https://github.com/MdSaddamkhan12/leetcode-solved-questions/tree/master/1021-remove-outermost-parentheses) |
 ## Stack
 |  |
 | ------- |
@@ -41,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/MdSaddamkhan12/leetcode-solved-questions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/MdSaddamkhan12/leetcode-solved-questions/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/MdSaddamkhan12/leetcode-solved-questions/tree/master/0901-online-stock-span) |
+| [1021-remove-outermost-parentheses](https://github.com/MdSaddamkhan12/leetcode-solved-questions/tree/master/1021-remove-outermost-parentheses) |
 ## Design
 |  |
 | ------- |
@@ -126,4 +128,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MdSaddamkhan12/leetcode-solved-questions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Bracket Sequences
+|  |
+| ------- |
+| [1021-remove-outermost-parentheses](https://github.com/MdSaddamkhan12/leetcode-solved-questions/tree/master/1021-remove-outermost-parentheses) |
 <!---LeetCode Topics End-->
