@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/MdSaddamkhan12/leetcode-solved-questions/tree/master/0344-reverse-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/MdSaddamkhan12/leetcode-solved-questions/tree/master/0424-longest-repeating-character-replacement) |
 | [1021-remove-outermost-parentheses](https://github.com/MdSaddamkhan12/leetcode-solved-questions/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/MdSaddamkhan12/leetcode-solved-questions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Stack
 |  |
 | ------- |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/MdSaddamkhan12/leetcode-solved-questions/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/MdSaddamkhan12/leetcode-solved-questions/tree/master/0901-online-stock-span) |
 | [1021-remove-outermost-parentheses](https://github.com/MdSaddamkhan12/leetcode-solved-questions/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/MdSaddamkhan12/leetcode-solved-questions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Design
 |  |
 | ------- |
@@ -132,4 +134,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/MdSaddamkhan12/leetcode-solved-questions/tree/master/1021-remove-outermost-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/MdSaddamkhan12/leetcode-solved-questions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 <!---LeetCode Topics End-->
